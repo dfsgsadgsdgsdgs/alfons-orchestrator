@@ -1,0 +1,25 @@
+{
+  "source": "Installed Alfons plugin snapshot, 2026-12-01",
+  "installed_main_sha256": "8ea9f0b8a29cfd39ee95de7bfad1745a0ff29fa9fab35918644662c277116faa",
+  "source_git_head": "ecd1a68add23f15286a61cd7e6ad9b6fb811f74e",
+  "working_tree_modified": true,
+  "upstream": "https://github.com/NousResearch/hermes-agent",
+  "upstream_reference_head": "ee2ed10ef554640ea6fdfb01c319e1a2fcd24823",
+  "source_file_sha256": {
+    "criterion_oracles.py": "e98ce6b27013bffc0b721a096de374a1072c7a8dde78942926e4e6594264f3c8",
+    "role_registry.py": "9e4983bf9696700c83fca6d61977a4b4a599d005e6d343403887919c662d9a10",
+    "runtime_permissions.py": "be0b56dceba3ee89ad5a2532bcdbabe90f760f50aad4654b345ce3fef4896476",
+    "turn_frame.py": "76a1db5e2d19508e334e037e4747b1c7ed56d4a7653fff021acc74fae79d5d40",
+    "plan_repair.py": "2d1b8636ee6b3f89b1427dcc0c954c7a11bf4eed4a026964d5d113fca2b43508",
+    "resilience.py": "ac2966024b0635bb9c58ad71886b886da429e8bd7744cdf7077ddb03e58a7838",
+    "quality.py": "f316efaeba40265a3a39649a65b4c93463d0bdc85353514ac3bc1849268d997c",
+    "host_timing.py": "34a77c329543912aecb6ae70c235aabe786c8919678ca2eda201af4e10e945a8",
+    "tests/test_plan_repair.py": "6d3bee26d0750a4a4a77132c83063c9f7770d060389d4341c3bee4093b521888",
+    "tests/test_resilience.py": "0a045487d8bc10b494051c03a5008d0c4e50a8a6e24fdf232cb703e67096eb21"
+  },
+  "adaptations": [
+    "role_registry.py: bind synthetic public contract and policy",
+    "tests: remove local host import paths",
+    "new offline demonstration adapter and examples"
+  ]
+}

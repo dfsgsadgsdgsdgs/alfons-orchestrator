@@ -1,0 +1,28 @@
+{
+  "plan_id": "demo-1",
+  "intent": "Inspect a synthetic document and summarize its format.",
+  "assumptions": [],
+  "depth": 1,
+  "max_attempts": 1,
+  "dependencies": [],
+  "roles": ["researcher"],
+  "side_effects": ["read"],
+  "capabilities": ["local"],
+  "skills": [],
+  "completion_condition": "A format summary has supporting evidence.",
+  "expected_evidence": ["receipt"],
+  "tasks": [
+    {
+      "item_id": "work-1",
+      "objective": "Describe the synthetic document format.",
+      "context": "A public demonstration document.",
+      "role": "researcher",
+      "capabilities": ["local"],
+      "skills": [],
+      "expected_evidence": ["receipt"],
+      "readback": "A supported format summary.",
+      "timeout_seconds": 60,
+      "side_effect": "read"
+    }
+  ]
+}

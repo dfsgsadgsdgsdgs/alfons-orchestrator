@@ -1,0 +1,4 @@
+# Example only. Merge into a disposable Hermes profile after review.
+plugins:
+  enabled:
+    - alfons-orchestrator

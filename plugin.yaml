@@ -1,0 +1,7 @@
+name: alfons-orchestrator
+version: 0.1.0
+description: "Public demonstration of Alfons orchestration contracts and plan repair. No task dispatch."
+kind: standalone
+provides_tools:
+  - alfons_validate_plan
+  - alfons_repair_plan

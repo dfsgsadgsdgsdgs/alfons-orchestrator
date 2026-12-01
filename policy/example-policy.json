@@ -1,0 +1,145 @@
+{
+  "policy_id": "alfons-orchestrator.public-example.v1",
+  "source": {
+    "path": "EXAMPLE_CONTRACT.md",
+    "sha256": "26e9d4fe787994be3ad1c2030f563be98f5565a90a48b6ec0d21a59559f7a73e"
+  },
+  "role_registry": {
+    "schema_version": "1.1.0",
+    "version": "public-example-1",
+    "aliases": {
+      "research": "researcher",
+      "code": "coder",
+      "verify": "verifier",
+      "debug": "debugger",
+      "review": "reviewer"
+    },
+    "route_aliases": {},
+    "child_roles": [
+      "coordinator",
+      "worker",
+      "coder",
+      "debugger",
+      "researcher",
+      "verifier",
+      "reviewer"
+    ],
+    "execution_roles": [
+      "worker",
+      "coder",
+      "debugger",
+      "researcher",
+      "verifier",
+      "reviewer"
+    ],
+    "selection_field": "objective",
+    "compatible_contract_digests": []
+  },
+  "roles": {
+    "main": {
+      "objective": "Perform the bounded main role in the public example.",
+      "runtime_tool_permissions": {
+        "allow": [
+          "delegate_task"
+        ],
+        "deny": [
+          "terminal",
+          "write_file"
+        ],
+        "allow_from_capabilities": false,
+        "host_authority": "root_main_tool_schema"
+      }
+    },
+    "coordinator": {
+      "objective": "Perform the bounded coordinator role in the public example.",
+      "runtime_tool_permissions": {
+        "allow": [
+          "delegate_task"
+        ],
+        "deny": [],
+        "allow_from_capabilities": false,
+        "host_authority": "coordinator_work_item"
+      }
+    },
+    "worker": {
+      "objective": "Perform the bounded worker role in the public example.",
+      "runtime_tool_permissions": {
+        "allow": [],
+        "deny": [],
+        "allow_from_capabilities": true,
+        "host_authority": "delegated_work_item"
+      }
+    },
+    "coder": {
+      "objective": "Perform the bounded coder role in the public example.",
+      "runtime_tool_permissions": {
+        "allow": [],
+        "deny": [],
+        "allow_from_capabilities": true,
+        "host_authority": "delegated_work_item"
+      }
+    },
+    "debugger": {
+      "objective": "Perform the bounded debugger role in the public example.",
+      "runtime_tool_permissions": {
+        "allow": [],
+        "deny": [],
+        "allow_from_capabilities": true,
+        "host_authority": "delegated_work_item"
+      }
+    },
+    "researcher": {
+      "objective": "Perform the bounded researcher role in the public example.",
+      "runtime_tool_permissions": {
+        "allow": [
+          "web_search",
+          "web_extract",
+          "read_file"
+        ],
+        "deny": [
+          "terminal",
+          "write_file"
+        ],
+        "allow_from_capabilities": false,
+        "host_authority": "researcher_read_only"
+      }
+    },
+    "verifier": {
+      "objective": "Perform the bounded verifier role in the public example.",
+      "runtime_tool_permissions": {
+        "allow": [
+          "read_file"
+        ],
+        "deny": [
+          "terminal",
+          "write_file"
+        ],
+        "allow_from_capabilities": false,
+        "host_authority": "verifier_read_only"
+      }
+    },
+    "reviewer": {
+      "objective": "Perform the bounded reviewer role in the public example.",
+      "runtime_tool_permissions": {
+        "allow": [
+          "read_file"
+        ],
+        "deny": [
+          "terminal",
+          "write_file"
+        ],
+        "allow_from_capabilities": false,
+        "host_authority": "reviewer_read_only"
+      }
+    },
+    "cron": {
+      "objective": "Perform the bounded cron role in the public example.",
+      "runtime_tool_permissions": {
+        "allow": [],
+        "deny": [],
+        "allow_from_capabilities": true,
+        "host_authority": "cron_job_host"
+      }
+    }
+  }
+}
